@@ -1,6 +1,6 @@
 # ZG's Straight-Cut Gears
 
-**A dynamic straight-cut gear whine system for [A-Chassis 1.5](https://www.roblox.com/).**
+**A dynamic straight-cut gear whine system for [A-Chassis 1.5](https://create.roblox.com/store/asset/5181235975/AChassis-6-C-Version-15).**
 
 Making an M3 GTR or any car with straight-cut gears, but every straight-cut gear sound plugin you find is terrible? This is what you need.
 
